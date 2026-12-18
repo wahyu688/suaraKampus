@@ -1,59 +1,161 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<h1 align="center">📢 SuaraKampus</h1>
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  Saluran pengaduan untuk mahasiswa dan dosen BINUS: lapor masalah di kampus, pantau sampai selesai.
 </p>
 
-## About Laravel
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white" alt="Laravel 12">
+  <img src="https://img.shields.io/badge/PHP-8.3-777BB4?logo=php&logoColor=white" alt="PHP 8.3">
+  <img src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white" alt="Bootstrap 5">
+  <img src="https://img.shields.io/badge/Docker-Dokploy-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/SDG-16-00689D" alt="SDG 16">
+</p>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+  <a href="http://suarakampus-suarakampus-xcdpay-b934a3-187-127-223-28.sslip.io"><b>🌐 Lihat demo</b></a>
+  ·
+  <a href="#-akun-demo">Akun demo</a>
+  ·
+  <a href="#-menjalankan-di-lokal">Jalankan di lokal</a>
+  ·
+  <a href="docs/DEPLOY-DOKPLOY.md">Panduan deploy</a>
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Tentang
 
-## Learning Laravel
+Masalah kecil di kampus sering dibiarkan karena mahasiswa tidak tahu harus lapor ke mana: AC kelas mati, tempat sampah penuh, lampu koridor padam. Masalah pribadi seperti perundungan atau konflik kelompok lebih sulit lagi diceritakan.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+**SuaraKampus** menyediakan satu tempat untuk melaporkan semuanya. Pelapor menulis deskripsi, melampirkan foto, dan bisa memilih untuk tetap **anonim**. Laporan diteruskan ke petugas yang tepat, lalu statusnya bisa dipantau dari *Menunggu* sampai *Selesai*.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Proyek ini mendukung **SDG 16: Peace, Justice and Strong Institutions** dengan saluran pengaduan yang mudah, aman, dan transparan.
 
-## Laravel Sponsors
+## Fitur
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+**Untuk pelapor (mahasiswa & dosen)**
+- Buat laporan dengan kategori, kampus, lokasi, tanggal kejadian, dan sampai 3 foto
+- Mode anonim, otomatis disarankan untuk kategori sensitif
+- Nomor laporan otomatis (`BN-2481`) dan riwayat status dalam bentuk timeline
+- Kirim pesan ke petugas, batalkan laporan yang masih menunggu, beri penilaian setelah selesai
+- Notifikasi lonceng setiap ada balasan atau perubahan status
 
-### Premium Partners
+**Untuk petugas, konselor, dan admin**
+- Daftar laporan dengan filter status, ubah status disertai catatan, balas pelapor
+- Kategori sensitif (perundungan, konflik, curhat akademik) **hanya** bisa dibuka konselor dan admin
+- Identitas pelapor anonim disembunyikan dari petugas
+- Admin mengelola kategori dan akun petugas (password sementara wajib diganti saat login pertama)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+**Tampilan**
+- Responsif: navbar di desktop, tab bar bawah di mobile
+- Gaya visual mengikuti BINUS Maya
 
-## Contributing
+## Peran pengguna
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Role | Akses |
+|---|---|
+| `student` | Daftar sendiri dengan email `@binus.ac.id` + NIM. Membuat dan memantau laporan sendiri |
+| `employee` | Dosen/staf, daftar sendiri dengan email `@binus.edu`. Hak sama seperti mahasiswa |
+| `staff` | Menangani laporan kategori **non-sensitif** |
+| `counselor` | Menangani laporan kategori **sensitif** |
+| `admin` | Melihat semua laporan, mengelola kategori dan petugas |
 
-## Code of Conduct
+Akun `staff`, `counselor`, dan `admin` hanya bisa dibuat oleh admin.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Akun demo
 
-## Security Vulnerabilities
+Semua akun memakai password **`password`**.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+| Email | Role |
+|---|---|
+| `mahasiswa@binus.ac.id` | Mahasiswa (punya 5 laporan contoh) |
+| `dosen@binus.edu` | Dosen |
+| `petugas@binus.edu` | Petugas Building Management |
+| `keamanan@binus.edu` | Petugas Keamanan Kampus |
+| `konselor@binus.edu` | Konselor |
+| `admin@binus.edu` | Admin |
 
-## License
+## Tech stack
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- **Laravel 12** dengan PHP 8.3, tanpa starter kit. Autentikasi ditulis manual
+- **MySQL / MariaDB** dengan Eloquent ORM
+- **Blade + Bootstrap 5** (CDN), ditambah design token di `public/css/suarakampus.css`
+- **Vanilla JavaScript** seperlunya (pratinjau foto, saran mode anonim)
+- **Docker + Dokploy** untuk deploy ke VPS
+
+## Menjalankan di lokal
+
+Butuh PHP 8.3+, Composer, dan MySQL (misalnya lewat XAMPP atau Laragon).
+
+```bash
+git clone https://github.com/wahyu688/suaraKampus.git
+cd suaraKampus
+
+composer install
+cp .env.example .env          # Windows: copy .env.example .env
+php artisan key:generate
+```
+
+Buat database kosong bernama `suarakampus`, sesuaikan `DB_USERNAME` dan `DB_PASSWORD` di `.env`, lalu:
+
+```bash
+php artisan migrate --seed
+php artisan storage:link
+php artisan serve
+```
+
+Buka <http://localhost:8000>.
+
+**Perintah berguna**
+
+```bash
+php artisan migrate:fresh --seed                   # reset database ke data contoh
+php artisan db:seed --class=DemoPaginationSeeder   # tambah 25 laporan untuk uji pagination
+```
+
+## Deploy
+
+Repo ini sudah menyertakan `Dockerfile` (PHP 8.3 + Apache). Saat container start, migration dan cache dijalankan otomatis, dan data contoh diisi kalau database masih kosong.
+
+Langkah lengkap di Dokploy ada di **[docs/DEPLOY-DOKPLOY.md](docs/DEPLOY-DOKPLOY.md)**.
+
+## Struktur proyek
+
+```
+app/
+├── Http/Controllers/
+│   ├── Auth/        login, daftar, ganti password
+│   ├── Staff/       halaman petugas & konselor
+│   └── Admin/       kelola kategori & petugas
+├── Http/Middleware/ cek role & paksa ganti password
+├── Http/Requests/   validasi form (Form Request)
+├── Models/          User, Report, Category, Campus, ...
+└── Notifications/   notifikasi lonceng
+database/
+├── migrations/
+├── factories/
+└── seeders/         data kampus, kategori, akun & laporan demo
+resources/views/     Blade: layout, komponen, halaman
+docker/              entrypoint & konfigurasi PHP untuk container
+```
+
+## Konsep Laravel yang dipakai
+
+Proyek ini adalah tugas kelompok mata kuliah, jadi setiap fitur sengaja memakai materi kelas:
+
+- **Routing:** route bernama, group, prefix, middleware, route model binding (`{report:code}`)
+- **Controller:** controller biasa dan gaya resource (`index`, `create`, `store`, `show`, `update`)
+- **Blade:** layout, komponen (`<x-status-badge>`, `<x-report-card>`, `<x-flash>`), `@error`, `old()`
+- **Database:** migration, seeder, factory
+- **Eloquent:** relasi `belongsTo`/`hasMany`, eager loading, scope, accessor, casts, model event
+- **Validasi:** Form Request dengan pesan error bahasa Indonesia
+- **Autentikasi manual:** `Auth::attempt()`, hashing password, regenerasi session
+- **Otorisasi:** middleware role dan pengecekan kepemilikan laporan
+- **Upload file:** `Storage` disk `public`
+- **Lainnya:** flash message, pagination, database notification
+
+---
+
+<p align="center">Proyek kelompok mata kuliah · BINUS University</p>
